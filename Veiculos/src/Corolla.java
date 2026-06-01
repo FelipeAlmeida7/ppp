@@ -1,0 +1,15 @@
+public class Corolla implements IVehicle{
+    @Override
+    public void start() {
+        System.out.println("Corolla ligou");
+    }
+    @Override
+    public void drive() {
+        System.out.println("Corolla rodando");
+    }
+    @Override
+    public void stop() {
+        System.out.println("Corolla parou");
+    }
+}
+
